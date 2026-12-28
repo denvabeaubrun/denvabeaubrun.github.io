@@ -23,7 +23,7 @@
     .main { margin-left: 220px; flex: 1; padding: 48px 48px 80px; border-left: 1px solid #f0f0f0; }
     .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px 32px; }
     .card { cursor: pointer; }
-    .card-thumb { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; margin-bottom: 14px; background: #f5f5f5; transition: opacity 0.2s; }
+    .card-thumb { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; margin-bottom: 14px; background: #f5f5f5; transition: opacity 0.2s; }
     .card-thumb.sq { aspect-ratio: 1; }
     .card:hover .card-thumb { opacity: 0.88; }
     .card-title { font-size: 15px; font-weight: 400; color: #111; margin-bottom: 3px; }
@@ -76,7 +76,7 @@
 </div>
 
     <div class="sidebar-section">
-      <span class="sidebar-label">WORK</span>
+      <span class="sidebar-label">CONTACT</span>
       <div class="sidebar-links">
         <a href="mailto:denvacbeaubrun@gmail.com">Contact</a>
       </div>
@@ -96,8 +96,8 @@
         <p class="card-year">2026</p>
       </div>
 
-      <div class="card" onclick="openModal('portrait')">
-        <img src="images/church-youth-night.png" class="card-thumb" alt="Church flyer">
+      <div class="card" onclick="openModal('churchflyer')">
+        <img src="images/church-youth-night.png" class="card-thumb" alt="Church youth night flyer">
         <p class="card-title">Church Youth Night — Flyer</p>
         <p class="card-year">2026</p>
       </div>
@@ -129,12 +129,12 @@
       about: 'A promotional cast flyer for Solar Eclipse, a new play by Ryan Skinner presented by Stageplays Theatre Company for two benefit performances in August 2026 at the Theater at St. Jean\'s in New York City. Credited as graphic designer on the production.',
       process: 'A glowing red eclipse over a starfield anchors the layout, with the title set in script type across the black disc. Below it, the cast, a short synopsis, and the performance and ticket details follow in a centered serif hierarchy so the key information reads quickly. Files were prepared for print with bleeds, color modes, and resolution set.'
     },
-    portrait: {
+    churchflyer: {
       title: 'Church Youth Night — Flyer',
       year: '2026',
       img: 'images/church-youth-night.png',
       role: 'Graphic design, layout, typography',
-      tools: 'Canva, Canva graphics',
+      tools: 'Canva',
       about: 'An event flyer for a youth night at United Church of God of Prophecy in Brooklyn. A blue-to-purple gradient sets a lively mood, while a line-art open Bible, disco ball, dice and raised hands bring together faith and fun.',
       process: 'Through several revisions, I centered the layout, grouped the event details, turned the activities into a single scannable line, replaced a watermarked graphic and recolored the decorative art white for better contrast.'
     },
