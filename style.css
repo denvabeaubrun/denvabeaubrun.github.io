@@ -9,6 +9,7 @@
   --blue: #e9f5fd;
   --green: #dce9d3;
   --lilac: #e4dbf3;
+  --yellow: #fbeebf;
   --pink: #f6dfe2;
 
   --side: clamp(24px, 6vw, 88px);      /* space at the left and right of the page */
@@ -196,6 +197,7 @@ a:focus-visible {
 .blue  { background: var(--blue); }
 .green { background: var(--green); }
 .lilac { background: var(--lilac); }
+.yellow { background: var(--yellow); }
 .pink  { background: var(--pink); }
 
 /* The church picture is very tall, so only the top shows */
@@ -203,6 +205,12 @@ a:focus-visible {
   aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: top;
+}
+
+/* Keeps a tall poster from filling the whole screen */
+.poster {
+  max-width: 440px;
+  margin: 0 auto;
 }
 
 .project h2 {
